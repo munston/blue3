@@ -1,0 +1,14 @@
+
+package hmatrix
+  flags: +openblas
+
+packages:
+ src/matrix
+ src/buffer
+ src/taylor
+ src/correction
+
+package matrix
+package buffer
+package taylor
+package correction
